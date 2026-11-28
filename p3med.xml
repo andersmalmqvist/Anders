@@ -14,7 +14,27 @@
     <itunes:author>Sveriges Radio</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music"/>
-    <lastBuildDate>Fri, 27 Nov 2026 11:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 16:03:00 +0000</lastBuildDate>
+    <item>
+      <title>P3 med Petter Hallén och Kevin Kyeswa</title>
+      <description>Petter och Kimbo serverar banger efter banger för att ge dig den bästa starten på lördagskvällen.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2892579</link>
+      <guid isPermaLink="false">p3med-2892579</guid>
+      <pubDate>Sat, 28 Nov 2026 16:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/11/p3_med_20261128_1703_192.m4a" length="169800271" type="audio/mp4"/>
+      <itunes:duration>7020</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/b805f379-256d-4d47-b06e-3ee55c228a45.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 Med Ison &amp; Dessi – GÄST: Jessica Almenäs</title>
+      <description>Förrädaraktuella Jessica Almenäs gästar och gör lördagslistor! Du som lyssnar kan tävla i ”Vem kan slå Dessi?” – och så gör vi en spellista åt en lyssnare!</description>
+      <link>https://www.sverigesradio.se/avsnitt/2892577</link>
+      <guid isPermaLink="false">p3med-2892577</guid>
+      <pubDate>Sat, 28 Nov 2026 13:02:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/11/p3_med_20261128_1402_192.m4a" length="258327417" type="audio/mp4"/>
+      <itunes:duration>10680</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/c33cada6-73b8-4617-aef2-0b29cc8e64b1.jpg?preset=api-default-square"/>
+    </item>
     <item>
       <title>P3 med Annie Widman</title>
       <description>Vad får vi för kväll med några av dom nya låtarna som har kommit idag? Annie reder ut den frågan tillsammans med producent-Roberto! Och musikreporter Natasha Azarmi kommer förbi för att titta närmre på bandet mellan techno och övergivna platser.</description>
@@ -194,26 +214,6 @@
       <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/11/p3_med_20261120_1230_192.m4a" length="261229820" type="audio/mp4"/>
       <itunes:duration>10800</itunes:duration>
       <itunes:image href="https://static-cdn.sr.se/images/4323/f77ef57d-4d35-4a45-ab41-eb9b353a7e47.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>Med Annie Widman</title>
-      <description>P3-profiler guidar dig genom den bästa musiken.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2890698</link>
-      <guid isPermaLink="false">p3med-2890698</guid>
-      <pubDate>Thu, 19 Nov 2026 21:30:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/11/p3_musik_20261119_2230_192.m4a" length="130615627" type="audio/mp4"/>
-      <itunes:duration>5400</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 med Natasha Azarmi</title>
-      <description>P3-profiler guidar dig genom den bästa musiken.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2890696</link>
-      <guid isPermaLink="false">p3med-2890696</guid>
-      <pubDate>Thu, 19 Nov 2026 16:30:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/11/p3_med_20261119_1730_192.m4a" length="217691711" type="audio/mp4"/>
-      <itunes:duration>9000</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/b14c26d0-3882-4afd-a48d-d9cb25b99a4a.jpg?preset=api-default-square"/>
     </item>
   </channel>
 </rss>
