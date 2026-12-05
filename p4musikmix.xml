@@ -14,7 +14,17 @@
     <itunes:author>Sveriges Radio</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music"/>
-    <lastBuildDate>Sat, 14 Nov 2026 17:03:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 18:03:00 +0000</lastBuildDate>
+    <item>
+      <title>Hans &amp; Valter vann P4 Nästa Stjärna 2026 och gästar P4 Musikmix!</title>
+      <description>Hans &amp; Valter består av fem medlemmar och alla gästar de Micke Cederberg i P4 Musikmix och väljer tre partydängor.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2901986</link>
+      <guid isPermaLink="false">p4musikmix-2901986</guid>
+      <pubDate>Sat, 28 Nov 2026 18:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/autorec/et2w/p4/p4_musikmix/2026/11/SRP4RIKS_2026-11-28_190300_7020_a32.m4a" length="28740206" type="audio/mp4"/>
+      <itunes:duration>7020</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/5483/eff80819-d3ef-4a7f-98c3-5119a6f71442.jpg?preset=api-default-square"/>
+    </item>
     <item>
       <title>Maria Jane Smith önskar partylåtar i P4 Musikmix!</title>
       <description>Maria Jane Smith får önska några partydängor hon gillar när hon gästar Micke Cederberg i P4 Musikmix!</description>
@@ -34,16 +44,6 @@
       <enclosure url="https://lyssna-cdn.sr.se/autorec/et2w/p4/p4_musikmix/2026/11/SRP4RIKS_2026-11-07_193000_5400_a32.m4a" length="22108223" type="audio/mp4"/>
       <itunes:duration>5400</itunes:duration>
       <itunes:image href="https://static-cdn.sr.se/images/5483/57b6f8a3-a300-456c-9c38-738b39921c20.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>FELICIA önskar partylåtar i P4 Musikmix!</title>
-      <description>FELICIA får önska några partydängor hon gillar när hon gästar Micke Cederberg i P4 Musikmix!</description>
-      <link>https://www.sverigesradio.se/avsnitt/2893637</link>
-      <guid isPermaLink="false">p4musikmix-2893637</guid>
-      <pubDate>Sat, 31 Oct 2026 18:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/autorec/et2w/p4/p4_musikmix/2026/10/SRP4RIKS_2026-10-31_190300_7020_a32.m4a" length="28740289" type="audio/mp4"/>
-      <itunes:duration>7020</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/5483/6c1a9045-b3ad-43ef-81bc-da5965785c2d.jpg?preset=api-default-square"/>
     </item>
   </channel>
 </rss>
