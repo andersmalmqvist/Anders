@@ -14,7 +14,17 @@
     <itunes:author>Sveriges Radio</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music"/>
-    <lastBuildDate>Mon, 30 Nov 2026 16:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:03:00 +0000</lastBuildDate>
+    <item>
+      <title>Med Annie Widman</title>
+      <description>P3-profiler guidar dig genom den bästa musiken.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2895306</link>
+      <guid isPermaLink="false">p3med-2895306</guid>
+      <pubDate>Sun, 06 Dec 2026 20:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261206_2103_192.m4a" length="82724223" type="audio/mp4"/>
+      <itunes:duration>3420</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
+    </item>
     <item>
       <title>P3 med Navid Bavey - inför Musikhjälpen</title>
       <description>P3-profiler guidar dig genom den bästa musiken.</description>
@@ -204,16 +214,6 @@
       <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/11/p3_med_20261122_1402_192.m4a" length="258327520" type="audio/mp4"/>
       <itunes:duration>10680</itunes:duration>
       <itunes:image href="https://static-cdn.sr.se/images/4323/aa2c450f-3486-44a8-910e-3a4fff24d60f.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 Musik</title>
-      <description>P3-profiler guidar dig genom den bästa musiken.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2897299</link>
-      <guid isPermaLink="false">p3med-2897299</guid>
-      <pubDate>Sat, 21 Nov 2026 22:30:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/11/p3_musik_20261121_2330_192.m4a" length="43539783" type="audio/mp4"/>
-      <itunes:duration>1800</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
     </item>
   </channel>
 </rss>
