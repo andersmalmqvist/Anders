@@ -14,7 +14,17 @@
     <itunes:author>Sveriges Radio</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music"/>
-    <lastBuildDate>Sat, 28 Nov 2026 18:03:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:03:00 +0000</lastBuildDate>
+    <item>
+      <title>Regnigt i P4 Musikmix med Cia Sivertsdotter ikväll</title>
+      <description>Förutom en blöt trippel, låter också DJ Bob drömmen bli sann, Ava Max och Benjamin Ingrosso ställer (nästan) samma fråga och Taio Cruz krossar hjärtan.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2894741</link>
+      <guid isPermaLink="false">p4musikmix-2894741</guid>
+      <pubDate>Sat, 05 Dec 2026 18:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/autorec/et2w/p4/p4_musikmix/2026/12/SRP4RIKS_2026-12-05_190300_7020_a32.m4a" length="28740215" type="audio/mp4"/>
+      <itunes:duration>7020</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/5483/0e43e2b1-8cfe-42fa-964e-8857baf219ca.jpg?preset=api-default-square"/>
+    </item>
     <item>
       <title>Hans &amp; Valter vann P4 Nästa Stjärna 2026 och gästar P4 Musikmix!</title>
       <description>Hans &amp; Valter består av fem medlemmar och alla gästar de Micke Cederberg i P4 Musikmix och väljer tre partydängor.</description>
