@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Elektroniskt i P2</title>
+    <link>https://www.sverigesradio.se/poddar/elektroniskt-i-p2</link>
+    <description>Elektroniskt i P2 som poddflöde - sändnings- och poddavsnitt, ljudet streamas direkt från Sveriges Radio.</description>
+    <language>sv</language>
+    <image>
+      <url>https://static-cdn.sr.se/images/4432/e006c7e4-4bff-47df-9b71-a545c9139d2b.jpg</url>
+      <title>Elektroniskt i P2</title>
+      <link>https://www.sverigesradio.se/poddar/elektroniskt-i-p2</link>
+    </image>
+    <itunes:image href="https://static-cdn.sr.se/images/4432/e006c7e4-4bff-47df-9b71-a545c9139d2b.jpg"/>
+    <itunes:author>Sveriges Radio</itunes:author>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:category text="Music"/>
+    <lastBuildDate>Sat, 05 Dec 2026 21:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Dekonstruerad popmusik och mätinstrument</title>
+      <description>Klara Lewis fortsätter göra enormt fin ambient på sitt nya album. Ah! Kosmos &amp; Hainbach gör musik på gamla mätinstrument.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2894211</link>
+      <guid isPermaLink="false">elektroniskt-2894211</guid>
+      <pubDate>Sat, 05 Dec 2026 21:00:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p2_musik/elektroniskt_i_p2/2026/12/elektroniskt_i_p2_20261205_2200_192.m4a" length="174153699" type="audio/mp4"/>
+      <itunes:duration>7200</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4432/491f1f2a-eb2a-4733-aa4b-ccb86ef42355.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>Musikalisk vandring och brinnande toner</title>
+      <description>Möt två av den svenska experimentmusikens mest lysande stjärnor: Maria W Horn och Kali Malone, båda albumaktuella under hösten.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2891534</link>
+      <guid isPermaLink="false">elektroniskt-2891534</guid>
+      <pubDate>Sat, 21 Nov 2026 21:00:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p2_musik/elektroniskt_i_p2/2026/11/elektroniskt_i_p2_20261121_2200_192.m4a" length="174153603" type="audio/mp4"/>
+      <itunes:duration>7200</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4432/395fca30-0773-477c-863d-776daec49ef9.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>Elektroniskt i P2 Podd #59: Chris Watson</title>
+      <description>Chris Watson är en av de mest framstående field-recordings-artisterna. Han är också en av ursprungsmedlemmarna i Cabaret Voltaire.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2877973</link>
+      <guid isPermaLink="false">elektroniskt-2877973</guid>
+      <pubDate>Fri, 13 Nov 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://static-cdn.sr.se/laddahem/podradio/2026/10/elektroniskt_i_p2_elektroniskt_i_p2_podd_59_ch_20261009_0737590282.mp3" length="11970758" type="audio/mpeg"/>
+      <itunes:duration>748</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4432/a12df1dd-29d9-469b-935b-915b025f2990.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>Filmens ljudvärldar</title>
+      <description>Möt albumaktuella Linus Hillborg och Midori Hirano - och hör dem prata om hur de komponerar musik till film.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2885827</link>
+      <guid isPermaLink="false">elektroniskt-2885827</guid>
+      <pubDate>Sat, 07 Nov 2026 21:00:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p2_musik/elektroniskt_i_p2/2026/11/elektroniskt_i_p2_20261107_2200_192.m4a" length="174153747" type="audio/mp4"/>
+      <itunes:duration>7200</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4432/e0e4f4fb-fed6-495f-8a77-9ef25811a683.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>Elektroniskt i P2 Podd #58: Suzanne Ciani</title>
+      <description>Suzanne Ciani har skapat fascinerande musik på sin Buchla sedan mitten av 1970-talet.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2874756</link>
+      <guid isPermaLink="false">elektroniskt-2874756</guid>
+      <pubDate>Fri, 16 Oct 2026 06:00:00 +0000</pubDate>
+      <enclosure url="https://static-cdn.sr.se/laddahem/podradio/2026/10/elektroniskt_i_p2_elektroniskt_i_p2_podd_58_su_20261007_1148409219.mp3" length="11721490" type="audio/mpeg"/>
+      <itunes:duration>732</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4432/7630fb65-407d-4991-9d52-3c1113c7dda9.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>Elektroniskt i P2 Podd#57: The Field</title>
+      <description>Axel Willner är tillbaka med sitt drömska, melankoliska technoprojekt The Field.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2851817</link>
+      <guid isPermaLink="false">elektroniskt-2851817</guid>
+      <pubDate>Sat, 19 Sep 2026 20:00:00 +0000</pubDate>
+      <enclosure url="https://static-cdn.sr.se/laddahem/podradio/2026/09/elektroniskt_i_p2_elektroniskt_i_p2_podd57_the_20260909_1317469245.mp3" length="13386395" type="audio/mpeg"/>
+      <itunes:duration>836</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4432/2a5d9856-a2ec-49e9-86de-3e0b61381442.jpeg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>Plåt och politik</title>
+      <description>Amerikanska duon Matmos utforskar metalliska klanger. Tonsättaren Laurent Güdel har undersökt elektronmusikstudiornas kulturpolitik.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2860728</link>
+      <guid isPermaLink="false">elektroniskt-2860728</guid>
+      <pubDate>Sat, 12 Sep 2026 20:00:00 +0000</pubDate>
+      <enclosure url="https://static-cdn.sr.se/laddahem/podradio/2026/09/elektroniskt_i_p2_plat_och_politik_20260904_1040453914.mp3" length="115193771" type="audio/mpeg"/>
+      <itunes:duration>7199</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4432/d78c335e-6e8f-4fa5-bc30-2c67609869e8.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>Elektroniskt i P2 Podd #56: Craven Faults</title>
+      <description>Varifrån kommer inspiration? Craven Faults hämtar den från Yorkshires postindustriella landskap.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2772678</link>
+      <guid isPermaLink="false">elektroniskt-2772678</guid>
+      <pubDate>Fri, 21 Aug 2026 06:00:00 +0000</pubDate>
+      <enclosure url="https://static-cdn.sr.se/laddahem/podradio/2026/08/elektroniskt_i_p2_elektroniskt_i_p2_podd_56_cr_20260819_1428482591.mp3" length="14772383" type="audio/mpeg"/>
+      <itunes:duration>923</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4432/07e72a6e-6404-4c9a-a5c2-dcc0f501d14b.jpeg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>Elektroniskt i P2 Podd #55: Noémi Büchi</title>
+      <description>Varifrån kommer inspiration? Noemi Büchi hämtar den från Francis Bacons målningar.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2772677</link>
+      <guid isPermaLink="false">elektroniskt-2772677</guid>
+      <pubDate>Fri, 17 Jul 2026 06:00:00 +0000</pubDate>
+      <enclosure url="https://static-cdn.sr.se/laddahem/podradio/2026/06/elektroniskt_i_p2_elektroniskt_i_p2_podd_55_no_20260616_1009086220.mp3" length="19315480" type="audio/mpeg"/>
+      <itunes:duration>1207</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4432/37d3fb6b-3e7c-46fe-9f12-2c2067e96cd4.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>Elektroniskt i P2 Podd #54: Loscil</title>
+      <description>Tät produktion i lager på lagerhar alltid varit utmärkande för Loscils ambientmusik</description>
+      <link>https://www.sverigesradio.se/avsnitt/2772675</link>
+      <guid isPermaLink="false">elektroniskt-2772675</guid>
+      <pubDate>Fri, 19 Jun 2026 06:00:00 +0000</pubDate>
+      <enclosure url="https://static-cdn.sr.se/laddahem/podradio/2026/03/elektroniskt_i_p2_elektroniskt_i_p2_podd_54_lo_20260318_1753378766.mp3" length="18218764" type="audio/mpeg"/>
+      <itunes:duration>1138</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4432/8fb1dd20-2c4a-4e77-9851-c2119d7defd5.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>Elektroniskt i P2 Podd #53: Cabaret Voltaire</title>
+      <description>Femtio år efter första spelningen stod Chris Watson och Stephen Mallinder på scen i Sheffield igen. Elektroniskt i P2 var där.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2772674</link>
+      <guid isPermaLink="false">elektroniskt-2772674</guid>
+      <pubDate>Fri, 15 May 2026 06:00:00 +0000</pubDate>
+      <enclosure url="https://static-cdn.sr.se/laddahem/podradio/2026/05/elektroniskt_i_p2_elektroniskt_i_p2_podd53_ca_20260501_1020458358.mp3" length="34818759" type="audio/mpeg"/>
+      <itunes:duration>2176</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4432/c1014b55-36cf-49af-8228-3649d97d8684.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>Elektroniskt i P2 Podd #52: Lars Gunnar Bodin</title>
+      <description>En av Sveriges största inom elektroakustisk musik, Lars-Gunnar Bodin, talar om musiken och orden.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2772673</link>
+      <guid isPermaLink="false">elektroniskt-2772673</guid>
+      <pubDate>Fri, 17 Apr 2026 06:00:00 +0000</pubDate>
+      <enclosure url="https://static-cdn.sr.se/laddahem/podradio/2026/03/elektroniskt_i_p2_elektroniskt_i_p2_podd_52_la_20260324_1342365414.mp3" length="13797031" type="audio/mpeg"/>
+      <itunes:duration>862</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4432/ca15d625-2f90-4726-958d-cc92b2a9fdac.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>Elektroniskt i P2 Podd #51: Lucrecia Dalt</title>
+      <description>Möt den colombianska electronicaartisten Lucrecia Dalt i två Elektroniskt i P2-intervjuer från 2020 och 2025.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2772672</link>
+      <guid isPermaLink="false">elektroniskt-2772672</guid>
+      <pubDate>Fri, 20 Mar 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://static-cdn.sr.se/laddahem/podradio/2026/03/elektroniskt_i_p2_elektroniskt_i_p2_podd_51_lu_20260318_1457451973.mp3" length="22512173" type="audio/mpeg"/>
+      <itunes:duration>1406</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4432/4a71d770-f29c-4db9-a113-800e70542b15.jpeg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>Elektroniskt i P2 Podd #50: Ash Fure</title>
+      <description>Möt Ash Fure som pratar om hur hon skapar sin bullrande ljudkonst och varför det är bra att upptäcka Berghain senare i livet.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2712689</link>
+      <guid isPermaLink="false">elektroniskt-2712689</guid>
+      <pubDate>Fri, 12 Dec 2025 07:00:00 +0000</pubDate>
+      <enclosure url="https://static-cdn.sr.se/laddahem/podradio/2025/11/elektroniskt_i_p2_elektroniskt_i_p2_podd_50_as_20251126_1306177135.mp3" length="15902136" type="audio/mpeg"/>
+      <itunes:duration>993</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4432/e0e9a07d-ebb3-41c0-a4aa-102eb3ab19e9.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>Elektroniskt i P2 Podd #49: Mark Pritchard</title>
+      <description>Han har varit med i Global Communication och Africa HiTech. Nu är Mark Pritchard aktuell med ett album tillsammans med Radiohead-sångaren Thom Yorke.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2703137</link>
+      <guid isPermaLink="false">elektroniskt-2703137</guid>
+      <pubDate>Fri, 14 Nov 2025 07:00:00 +0000</pubDate>
+      <enclosure url="https://static-cdn.sr.se/laddahem/podradio/2025/11/elektroniskt_i_p2_elektroniskt_i_p2_podd_49_ma_20251112_1000438443.mp3" length="15670830" type="audio/mpeg"/>
+      <itunes:duration>979</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4432/e7ce2217-41fc-43a2-8ae6-ee4899ab4e1e.jpg?preset=api-default-square"/>
+    </item>
+  </channel>
+</rss>
