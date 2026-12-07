@@ -14,7 +14,27 @@
     <itunes:author>Sveriges Radio</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music"/>
-    <lastBuildDate>Sun, 06 Dec 2026 20:03:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:30:00 +0000</lastBuildDate>
+    <item>
+      <title>P3 med Navid Bavey</title>
+      <description>P3-profiler guidar dig genom den bästa musiken.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2896183</link>
+      <guid isPermaLink="false">p3med-2896183</guid>
+      <pubDate>Mon, 07 Dec 2026 16:30:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261207_1730_192.m4a" length="217691607" type="audio/mp4"/>
+      <itunes:duration>9000</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/50c212e8-f887-4e59-b018-fb3c3b13d089.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>Juan Havana</title>
+      <description>P3-profiler guidar dig genom den bästa musiken.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2896181</link>
+      <guid isPermaLink="false">p3med-2896181</guid>
+      <pubDate>Mon, 07 Dec 2026 11:30:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/autorec/et2w/p3/p3_med/2026/12/p3_med_20261207_1230_32.m4a" length="44214627" type="audio/mp4"/>
+      <itunes:duration>10800</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
+    </item>
     <item>
       <title>Med Annie Widman</title>
       <description>P3-profiler guidar dig genom den bästa musiken.</description>
@@ -194,26 +214,6 @@
       <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/11/p3_med_20261123_1730_192.m4a" length="217691439" type="audio/mp4"/>
       <itunes:duration>9000</itunes:duration>
       <itunes:image href="https://static-cdn.sr.se/images/4323/50c212e8-f887-4e59-b018-fb3c3b13d089.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 med Juan Havana</title>
-      <description>Juan ger ett smakprov av sin senaste P3 Loungemix där andinska panflöjter möter dansanta beats. Och Fabian Lantz kommer förbi för att kolla hur mycket gåshud man får av veckans P3 hit.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2892535</link>
-      <guid isPermaLink="false">p3med-2892535</guid>
-      <pubDate>Mon, 23 Nov 2026 11:30:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/11/p3_med_20261123_1230_192.m4a" length="261229891" type="audio/mp4"/>
-      <itunes:duration>10800</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/0c36da39-2db3-4f34-9f68-76fa3c0ebe99.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 med Ison Glasgow och Petter Ströbaek</title>
-      <description>Söndagshäng med Ison och Petter! Måste julklappar kosta lika mycket? Och du kan tävla i Svara fel och försöka slå Peshang Rad!</description>
-      <link>https://www.sverigesradio.se/avsnitt/2890723</link>
-      <guid isPermaLink="false">p3med-2890723</guid>
-      <pubDate>Sun, 22 Nov 2026 13:02:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/11/p3_med_20261122_1402_192.m4a" length="258327520" type="audio/mp4"/>
-      <itunes:duration>10680</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/aa2c450f-3486-44a8-910e-3a4fff24d60f.jpg?preset=api-default-square"/>
     </item>
   </channel>
 </rss>
