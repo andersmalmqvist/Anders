@@ -14,7 +14,37 @@
     <itunes:author>Sveriges Radio</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music"/>
-    <lastBuildDate>Mon, 07 Dec 2026 16:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:03:00 +0000</lastBuildDate>
+    <item>
+      <title>Med Annie Widman</title>
+      <description>P3-profiler guidar dig genom den bästa musiken.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2897306</link>
+      <guid isPermaLink="false">p3med-2897306</guid>
+      <pubDate>Tue, 08 Dec 2026 21:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261208_2203_192.m4a" length="169800398" type="audio/mp4"/>
+      <itunes:duration>7020</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 med Navid Bavey</title>
+      <description>P3-profiler guidar dig genom den bästa musiken.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2896207</link>
+      <guid isPermaLink="false">p3med-2896207</guid>
+      <pubDate>Tue, 08 Dec 2026 16:30:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261208_1730_192.m4a" length="217691583" type="audio/mp4"/>
+      <itunes:duration>9000</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/50c212e8-f887-4e59-b018-fb3c3b13d089.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 med Juan Havana</title>
+      <description>Juan diskuterar The Tupac Tapes och debatten om de gamla intervjuerna är viktiga eller kanske bara river upp gamla sår. Dessutom ett djupdyk i Oskar Linnros som är nominerad till årets låt på P3-guld.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2896205</link>
+      <guid isPermaLink="false">p3med-2896205</guid>
+      <pubDate>Tue, 08 Dec 2026 11:30:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261208_1230_192.m4a" length="261229986" type="audio/mp4"/>
+      <itunes:duration>10800</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/0c36da39-2db3-4f34-9f68-76fa3c0ebe99.jpg?preset=api-default-square"/>
+    </item>
     <item>
       <title>P3 med Navid Bavey</title>
       <description>P3-profiler guidar dig genom den bästa musiken.</description>
@@ -182,36 +212,6 @@
       <guid isPermaLink="false">p3med-2892545</guid>
       <pubDate>Tue, 24 Nov 2026 16:30:00 +0000</pubDate>
       <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/11/p3_med_20261124_1730_192.m4a" length="217691739" type="audio/mp4"/>
-      <itunes:duration>9000</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/50c212e8-f887-4e59-b018-fb3c3b13d089.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 med Juan Havana</title>
-      <description>P3 Din Gatas Kimbo och Juan ställer sig frågan ”varför vill rappare vara med i TV-spel?”. Dessutom: Juan tittar närmre på artister som kallas för ”reinkarnationer”.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2892543</link>
-      <guid isPermaLink="false">p3med-2892543</guid>
-      <pubDate>Tue, 24 Nov 2026 11:30:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/11/p3_med_20261124_1230_192.m4a" length="261229842" type="audio/mp4"/>
-      <itunes:duration>10800</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/0c36da39-2db3-4f34-9f68-76fa3c0ebe99.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>Med Annie Widman</title>
-      <description>P3-profiler guidar dig genom den bästa musiken.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2892540</link>
-      <guid isPermaLink="false">p3med-2892540</guid>
-      <pubDate>Mon, 23 Nov 2026 22:07:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/11/p3_musik_20261123_2307_192.m4a" length="76919031" type="audio/mp4"/>
-      <itunes:duration>3180</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 med Navid Bavey</title>
-      <description>Little Jinder gästar och berättar om den kreativa inspirationen bakom nya ”Live Från Hell” och så om vilka kultbandet The Shaggs är som ska få sin egen dokumentär snart.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2892537</link>
-      <guid isPermaLink="false">p3med-2892537</guid>
-      <pubDate>Mon, 23 Nov 2026 16:30:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/11/p3_med_20261123_1730_192.m4a" length="217691439" type="audio/mp4"/>
       <itunes:duration>9000</itunes:duration>
       <itunes:image href="https://static-cdn.sr.se/images/4323/50c212e8-f887-4e59-b018-fb3c3b13d089.jpg?preset=api-default-square"/>
     </item>
