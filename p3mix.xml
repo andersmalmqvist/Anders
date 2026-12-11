@@ -14,7 +14,47 @@
     <itunes:author>Sveriges Radio</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music"/>
-    <lastBuildDate>Sat, 28 Nov 2026 19:03:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 20:03:00 +0000</lastBuildDate>
+    <item>
+      <title>P3 Loungemix 2026 med Juan Havana</title>
+      <description>Musiken, ögonblicken och upptäckterna som färgade mina skivspelare under 2026!</description>
+      <link>https://www.sverigesradio.se/avsnitt/2896227</link>
+      <guid isPermaLink="false">p3mix-2896227</guid>
+      <pubDate>Fri, 11 Dec 2026 20:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_loungemix/2026/12/p3_loungemix_20261211_2103_192.m4a" length="82723111" type="audio/mp4"/>
+      <itunes:duration>3420</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/5047/07cd758f-4212-46a1-bdbb-c9b9d19b6206.png?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 Klubbmix Årsbästa 2026 med Linda Nordeman &amp; Calle Dernulf (Del 2)</title>
+      <description>Stora klubblåtar och favoriter från 2026 med Linda Nordeman &amp; Calle Dernulf. Dansmusik som satt avtryck under året i varierade sound av house, UK Garage, techno och bas smatter.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2896226</link>
+      <guid isPermaLink="false">p3mix-2896226</guid>
+      <pubDate>Fri, 11 Dec 2026 19:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_klubbmix/2026/12/p3_klubbmix_20261211_2003_192.m4a" length="82723231" type="audio/mp4"/>
+      <itunes:duration>3420</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/5047/f76c4f44-4ec5-476a-b18e-bc24d84eb0b0.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 Klubbmix Årsbästa 2026 med Linda Nordeman &amp; Calle Dernulf (Del 1)</title>
+      <description>Stora klubblåtar och favoriter från 2026 med Linda Nordeman &amp; Calle Dernulf. Dansmusik som satt avtryck under året i varierade sound av house, nu-disco, breakbeat, rave, electro m.m</description>
+      <link>https://www.sverigesradio.se/avsnitt/2896225</link>
+      <guid isPermaLink="false">p3mix-2896225</guid>
+      <pubDate>Fri, 11 Dec 2026 18:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_klubbmix/2026/12/p3_klubbmix_20261211_1903_192.m4a" length="82724163" type="audio/mp4"/>
+      <itunes:duration>3420</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/5047/86166f04-73ae-4416-bd9a-5f157b1f4c0b.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 Hitmix 2026 med Assaad Daoudi</title>
+      <description>Assaad summerar 2026 genom låtar, artister och musikögonblick som satt störst avtryck i hans musikhjärta. Här hör du popdrottningar, nya stjärnskott och hitfenomen från året som gått!</description>
+      <link>https://www.sverigesradio.se/avsnitt/2896224</link>
+      <guid isPermaLink="false">p3mix-2896224</guid>
+      <pubDate>Fri, 11 Dec 2026 17:02:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_hitmix/2026/12/p3_hitmix_20261211_1802_192.m4a" length="84175151" type="audio/mp4"/>
+      <itunes:duration>3480</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/5047/a542cc75-1c9b-49b2-bda4-50ff088665c7.jpg?preset=api-default-square"/>
+    </item>
     <item>
       <title>P3 Klubbmixhits med Samir Yosufi: 15 anthems bortom The Bells</title>
       <description>Det vore inte att sticka ut hakan direkt, att kalla ”The Bells” av Jeff Mills för världens mest kända technolåt. Men vilka fler finns där ute?</description>
@@ -174,46 +214,6 @@
       <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/skivhyllan_i_p3/2026/11/skivhyllan_i_p3_20261114_1903_192.m4a" length="82724163" type="audio/mp4"/>
       <itunes:duration>3420</itunes:duration>
       <itunes:image href="https://static-cdn.sr.se/images/5047/fad6a3c5-09df-4fc8-875a-f8e8910380ab.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 Tracksmix 10-tal med Mio Oliwa</title>
-      <description>Euforiska dansgolvshits, popklassiker &amp; indiefavoriter, allt från 10-talet i veckans Tracksmix! Musik av bl.a. Beyoncé, Håkan Hellström &amp; Tame Impala.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2888041</link>
-      <guid isPermaLink="false">p3mix-2888041</guid>
-      <pubDate>Sat, 14 Nov 2026 12:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/isidor/2026/12/p3_mix_p3_tracksmix_10tal_med_mio_ol_20261201_1618446023_a32.m4a" length="14003349" type="audio/mp4"/>
-      <itunes:duration>3420</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/5047/2a0c0c40-03a4-4d24-b800-43804bc899e5.png?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 Loungemix med Juan Havana</title>
-      <description>Spanglish! När två språk blir ett sound.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2888037</link>
-      <guid isPermaLink="false">p3mix-2888037</guid>
-      <pubDate>Fri, 13 Nov 2026 20:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_loungemix/2026/11/p3_loungemix_20261113_2103_192.m4a" length="82724199" type="audio/mp4"/>
-      <itunes:duration>3420</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/5047/07cd758f-4212-46a1-bdbb-c9b9d19b6206.png?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 Klubbmix med Samir Yosufi: Acid overload</title>
-      <description>Det knorrar i dansmusiken som aldrig förr, från Colombia via Stockholm till Hong Kong. Månadens smak är: acid!</description>
-      <link>https://www.sverigesradio.se/avsnitt/2888036</link>
-      <guid isPermaLink="false">p3mix-2888036</guid>
-      <pubDate>Fri, 13 Nov 2026 19:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_klubbmix/2026/11/p3_klubbmix_20261113_2003_192.m4a" length="82724211" type="audio/mp4"/>
-      <itunes:duration>3420</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/5047/d716650e-c51d-4013-871c-223000f558ae.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 Klubbmixhits med Platoon</title>
-      <description>DJ-kollektivet Platoon bjuder på en timme fylld av årets största hits, klubbklassiker och egna mashups. Allt ni hör i mixen är exklusivt producerat av Arvid, Lukas och Max - från studsiga housebeats till poppiga allsångsfavoriter. Repris.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2888789</link>
-      <guid isPermaLink="false">p3mix-2888789</guid>
-      <pubDate>Fri, 13 Nov 2026 18:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_klubbmixhits/2026/11/p3_klubbmixhits_20261113_1903_192.m4a" length="82724223" type="audio/mp4"/>
-      <itunes:duration>3420</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/5047/5fd955e3-5beb-4c09-8553-36f007fcc767.jpg?preset=api-default-square"/>
     </item>
   </channel>
 </rss>
