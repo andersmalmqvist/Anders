@@ -14,7 +14,17 @@
     <itunes:author>Sveriges Radio</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music"/>
-    <lastBuildDate>Sat, 12 Dec 2026 16:03:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 13:02:00 +0000</lastBuildDate>
+    <item>
+      <title>P3 med Ison Glasgow och Dessi Hietala</title>
+      <description>Svärmors extranyckel i veckans dilemma, Svara fel mot Torbjörn Averås Skorup, en VS. Team Ison eller Team Dessi och mycket mer!</description>
+      <link>https://www.sverigesradio.se/avsnitt/2896199</link>
+      <guid isPermaLink="false">p3med-2896199</guid>
+      <pubDate>Sun, 13 Dec 2026 13:02:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261213_1402_192.m4a" length="258327111" type="audio/mp4"/>
+      <itunes:duration>10680</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/c33cada6-73b8-4617-aef2-0b29cc8e64b1.jpg?preset=api-default-square"/>
+    </item>
     <item>
       <title>P3 med Petter Hallén och Kevin Kyeswa</title>
       <description>Petter och Kimbo serverar banger efter banger för att ge dig den bästa starten på lördagskvällen.</description>
@@ -204,16 +214,6 @@
       <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/11/p3_med_20261128_1703_192.m4a" length="169800271" type="audio/mp4"/>
       <itunes:duration>7020</itunes:duration>
       <itunes:image href="https://static-cdn.sr.se/images/4323/b805f379-256d-4d47-b06e-3ee55c228a45.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 Med Ison &amp; Dessi – GÄST: Jessica Almenäs</title>
-      <description>Förrädaraktuella Jessica Almenäs gästar och gör lördagslistor! Du som lyssnar kan tävla i ”Vem kan slå Dessi?” – och så gör vi en spellista åt en lyssnare!</description>
-      <link>https://www.sverigesradio.se/avsnitt/2892577</link>
-      <guid isPermaLink="false">p3med-2892577</guid>
-      <pubDate>Sat, 28 Nov 2026 13:02:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/11/p3_med_20261128_1402_192.m4a" length="258327417" type="audio/mp4"/>
-      <itunes:duration>10680</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/c33cada6-73b8-4617-aef2-0b29cc8e64b1.jpg?preset=api-default-square"/>
     </item>
   </channel>
 </rss>
