@@ -14,7 +14,17 @@
     <itunes:author>Sveriges Radio</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music"/>
-    <lastBuildDate>Sat, 19 Dec 2026 22:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:02:00 +0000</lastBuildDate>
+    <item>
+      <title>P3 med Ison Glasgow och Petter Ströbaek</title>
+      <description>Ison och Petter vrider och vänder på veckans moraliska dilemma. Du kan tävla i Svara fel, vi bjuder på streamingtips och en klassisk VS.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2898754</link>
+      <guid isPermaLink="false">p3med-2898754</guid>
+      <pubDate>Sun, 20 Dec 2026 13:02:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261220_1402_192.m4a" length="258327425" type="audio/mp4"/>
+      <itunes:duration>10680</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/aa2c450f-3486-44a8-910e-3a4fff24d60f.jpg?preset=api-default-square"/>
+    </item>
     <item>
       <title>P3 Musik</title>
       <description>P3-profiler guidar dig genom den bästa musiken.</description>
@@ -204,16 +214,6 @@
       <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261211_1230_192.m4a" length="261229846" type="audio/mp4"/>
       <itunes:duration>10800</itunes:duration>
       <itunes:image href="https://static-cdn.sr.se/images/4323/f77ef57d-4d35-4a45-ab41-eb9b353a7e47.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>Med Annie Widman</title>
-      <description>P3-profiler guidar dig genom den bästa musiken.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2864333</link>
-      <guid isPermaLink="false">p3med-2864333</guid>
-      <pubDate>Thu, 10 Dec 2026 21:30:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261210_2230_192.m4a" length="130615687" type="audio/mp4"/>
-      <itunes:duration>5400</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
     </item>
   </channel>
 </rss>
