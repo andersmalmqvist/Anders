@@ -14,7 +14,27 @@
     <itunes:author>Sveriges Radio</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music"/>
-    <lastBuildDate>Sun, 20 Dec 2026 13:02:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:30:00 +0000</lastBuildDate>
+    <item>
+      <title>P3 med Navid Bavey</title>
+      <description>P3-profiler guidar dig genom den bästa musiken.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2898760</link>
+      <guid isPermaLink="false">p3med-2898760</guid>
+      <pubDate>Mon, 21 Dec 2026 16:30:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261221_1730_192.m4a" length="217691751" type="audio/mp4"/>
+      <itunes:duration>9000</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/50c212e8-f887-4e59-b018-fb3c3b13d089.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 med Juan Havana</title>
+      <description>Juan bjuder på ett smakprov från sin senaste P3 Loungemix där han tar en resa genom karibisk afro-house! Juan kommer också reda ut ett bråk som uppstått kring ett J Dilla beat.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2898758</link>
+      <guid isPermaLink="false">p3med-2898758</guid>
+      <pubDate>Mon, 21 Dec 2026 11:30:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261221_1230_192.m4a" length="261229881" type="audio/mp4"/>
+      <itunes:duration>10800</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/0c36da39-2db3-4f34-9f68-76fa3c0ebe99.jpg?preset=api-default-square"/>
+    </item>
     <item>
       <title>P3 med Ison Glasgow och Petter Ströbaek</title>
       <description>Ison och Petter vrider och vänder på veckans moraliska dilemma. Du kan tävla i Svara fel, vi bjuder på streamingtips och en klassisk VS.</description>
@@ -194,26 +214,6 @@
       <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261212_1703_192.m4a" length="169800151" type="audio/mp4"/>
       <itunes:duration>7020</itunes:duration>
       <itunes:image href="https://static-cdn.sr.se/images/4323/b805f379-256d-4d47-b06e-3ee55c228a45.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 med Ison och Dessi GÄST: TORBJÖRN AVERÅS SKORUP</title>
-      <description>Torbjörn Averås Skorup gästar och gör lördagslistor om olika sätt att dela ut julklappar på. Och vi tävlar i ”Vem kan slå Dessi”!</description>
-      <link>https://www.sverigesradio.se/avsnitt/2896190</link>
-      <guid isPermaLink="false">p3med-2896190</guid>
-      <pubDate>Sat, 12 Dec 2026 13:02:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261212_1402_192.m4a" length="258327541" type="audio/mp4"/>
-      <itunes:duration>10680</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/c33cada6-73b8-4617-aef2-0b29cc8e64b1.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 med Annie Widman</title>
-      <description>Annie tittar närmre på hur Terras senaste år har gått och hur dom fick sin P3 Guld nominering i famnen. Och Tina Mehrafzoon kommer förbi för att titta närmre på vad grejen är med Slayyyters uppföljare ”Worst man in America”.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2896221</link>
-      <guid isPermaLink="false">p3med-2896221</guid>
-      <pubDate>Fri, 11 Dec 2026 11:30:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261211_1230_192.m4a" length="261229846" type="audio/mp4"/>
-      <itunes:duration>10800</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/f77ef57d-4d35-4a45-ab41-eb9b353a7e47.jpg?preset=api-default-square"/>
     </item>
   </channel>
 </rss>
