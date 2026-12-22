@@ -36,16 +36,6 @@
       <itunes:image href="https://static-cdn.sr.se/images/4432/491f1f2a-eb2a-4733-aa4b-ccb86ef42355.jpg?preset=api-default-square"/>
     </item>
     <item>
-      <title>Musikalisk vandring och brinnande toner</title>
-      <description>Möt två av den svenska experimentmusikens mest lysande stjärnor: Maria W Horn och Kali Malone, båda albumaktuella under hösten.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2891534</link>
-      <guid isPermaLink="false">elektroniskt-2891534</guid>
-      <pubDate>Sat, 21 Nov 2026 21:00:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p2_musik/elektroniskt_i_p2/2026/11/elektroniskt_i_p2_20261121_2200_192.m4a" length="174153603" type="audio/mp4"/>
-      <itunes:duration>7200</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4432/395fca30-0773-477c-863d-776daec49ef9.jpg?preset=api-default-square"/>
-    </item>
-    <item>
       <title>Elektroniskt i P2 Podd #59: Chris Watson</title>
       <description>Chris Watson är en av de mest framstående field-recordings-artisterna. Han är också en av ursprungsmedlemmarna i Cabaret Voltaire.</description>
       <link>https://www.sverigesradio.se/avsnitt/2877973</link>
@@ -164,6 +154,16 @@
       <enclosure url="https://static-cdn.sr.se/laddahem/podradio/2025/11/elektroniskt_i_p2_elektroniskt_i_p2_podd_49_ma_20251112_1000438443.mp3" length="15670830" type="audio/mpeg"/>
       <itunes:duration>979</itunes:duration>
       <itunes:image href="https://static-cdn.sr.se/images/4432/e7ce2217-41fc-43a2-8ae6-ee4899ab4e1e.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>Elektroniskt i P2 Podd #48: Dorit Chrysler</title>
+      <description>Dorit Chrysler berättar om sitt favoritinstrument: thereminen.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2651415</link>
+      <guid isPermaLink="false">elektroniskt-2651415</guid>
+      <pubDate>Fri, 03 Oct 2025 06:00:00 +0000</pubDate>
+      <enclosure url="https://static-cdn.sr.se/laddahem/podradio/2025/08/elektroniskt_i_p2_elektroniskt_i_p2_podd_48_do_20250917_1153472710.mp3" length="21077915" type="audio/mpeg"/>
+      <itunes:duration>1317</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4432/0b8e72ea-9ca9-4655-9624-2243b26ed40c.jpg?preset=api-default-square"/>
     </item>
   </channel>
 </rss>
