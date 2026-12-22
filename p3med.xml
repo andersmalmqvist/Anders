@@ -14,7 +14,37 @@
     <itunes:author>Sveriges Radio</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music"/>
-    <lastBuildDate>Mon, 21 Dec 2026 16:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:03:00 +0000</lastBuildDate>
+    <item>
+      <title>Med Annie Widman</title>
+      <description>P3-profiler guidar dig genom den bästa musiken.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2898768</link>
+      <guid isPermaLink="false">p3med-2898768</guid>
+      <pubDate>Tue, 22 Dec 2026 21:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261222_2203_192.m4a" length="169800187" type="audio/mp4"/>
+      <itunes:duration>7020</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 med Navid Bavey</title>
+      <description>P3-profiler guidar dig genom den bästa musiken.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2898766</link>
+      <guid isPermaLink="false">p3med-2898766</guid>
+      <pubDate>Tue, 22 Dec 2026 16:30:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261222_1730_192.m4a" length="217691835" type="audio/mp4"/>
+      <itunes:duration>9000</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/50c212e8-f887-4e59-b018-fb3c3b13d089.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 med Juan Havana</title>
+      <description>Juan ger en hyllning till rapparen MF DOOM vars diskografi funnit en ny publik genom filmen ”Avengers: Doomsday”. Och sedan kommer Juan och producent-Roberto reda ut vad som fanns i Beyoncés dyra merch-låda.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2898764</link>
+      <guid isPermaLink="false">p3med-2898764</guid>
+      <pubDate>Tue, 22 Dec 2026 11:30:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261222_1230_192.m4a" length="261229917" type="audio/mp4"/>
+      <itunes:duration>10800</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/0c36da39-2db3-4f34-9f68-76fa3c0ebe99.jpg?preset=api-default-square"/>
+    </item>
     <item>
       <title>P3 med Navid Bavey</title>
       <description>P3-profiler guidar dig genom den bästa musiken.</description>
@@ -184,36 +214,6 @@
       <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261214_1730_192.m4a" length="217691679" type="audio/mp4"/>
       <itunes:duration>9000</itunes:duration>
       <itunes:image href="https://static-cdn.sr.se/images/4323/50c212e8-f887-4e59-b018-fb3c3b13d089.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 med Juan Havana</title>
-      <description>Juan ger ett smakprov på sin senaste P3 Loungemix som blickar tillbaka genom året som gått. Och Fabian Lantz kommer förbi för att reda ut Gotyes stämningsansökan mot Doechii.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2898717</link>
-      <guid isPermaLink="false">p3med-2898717</guid>
-      <pubDate>Mon, 14 Dec 2026 11:30:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/autorec/et2w/p3/p3_med/2026/12/p3_med_20261214_1230_32.m4a" length="44214659" type="audio/mp4"/>
-      <itunes:duration>10800</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/0c36da39-2db3-4f34-9f68-76fa3c0ebe99.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 med Ison Glasgow och Dessi Hietala</title>
-      <description>Svärmors extranyckel i veckans dilemma, Svara fel mot Torbjörn Averås Skorup, en VS. Team Ison eller Team Dessi och mycket mer!</description>
-      <link>https://www.sverigesradio.se/avsnitt/2896199</link>
-      <guid isPermaLink="false">p3med-2896199</guid>
-      <pubDate>Sun, 13 Dec 2026 13:02:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261213_1402_192.m4a" length="258327111" type="audio/mp4"/>
-      <itunes:duration>10680</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/c33cada6-73b8-4617-aef2-0b29cc8e64b1.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 med Petter Hallén och Kevin Kyeswa</title>
-      <description>Petter och Kimbo serverar banger efter banger för att ge dig den bästa starten på lördagskvällen.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2896192</link>
-      <guid isPermaLink="false">p3med-2896192</guid>
-      <pubDate>Sat, 12 Dec 2026 16:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261212_1703_192.m4a" length="169800151" type="audio/mp4"/>
-      <itunes:duration>7020</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/b805f379-256d-4d47-b06e-3ee55c228a45.jpg?preset=api-default-square"/>
     </item>
   </channel>
 </rss>
