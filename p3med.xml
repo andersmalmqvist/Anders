@@ -14,7 +14,67 @@
     <itunes:author>Sveriges Radio</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music"/>
-    <lastBuildDate>Wed, 23 Dec 2026 21:03:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:05:00 +0000</lastBuildDate>
+    <item>
+      <title>Med Annie Widman</title>
+      <description>P3-profiler guidar dig genom den bästa musiken.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2898983</link>
+      <guid isPermaLink="false">p3med-2898983</guid>
+      <pubDate>Thu, 24 Dec 2026 21:05:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261224_2205_192.m4a" length="166897909" type="audio/mp4"/>
+      <itunes:duration>6900</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 Musik</title>
+      <description>P3-profiler guidar dig genom den bästa musiken.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2898980</link>
+      <guid isPermaLink="false">p3med-2898980</guid>
+      <pubDate>Thu, 24 Dec 2026 16:30:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261224_1730_192.m4a" length="217691931" type="audio/mp4"/>
+      <itunes:duration>9000</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 Musik med Natasha Azarmi</title>
+      <description>P3-profiler guidar dig genom den bästa musiken.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2898979</link>
+      <guid isPermaLink="false">p3med-2898979</guid>
+      <pubDate>Thu, 24 Dec 2026 14:30:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261224_1530_192.m4a" length="174153991" type="audio/mp4"/>
+      <itunes:duration>7200</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/f20bde60-d8bf-4b38-99a5-20729a44806a.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 Musik med Annie Widman</title>
+      <description>P3-profiler guidar dig genom den bästa musiken.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2907856</link>
+      <guid isPermaLink="false">p3med-2907856</guid>
+      <pubDate>Thu, 24 Dec 2026 12:30:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261224_1330_192.m4a" length="174154014" type="audio/mp4"/>
+      <itunes:duration>7200</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/f77ef57d-4d35-4a45-ab41-eb9b353a7e47.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>Med Emma Percival</title>
+      <description>P3-profiler guidar dig genom den bästa musiken.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2898978</link>
+      <guid isPermaLink="false">p3med-2898978</guid>
+      <pubDate>Thu, 24 Dec 2026 10:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261224_1103_192.m4a" length="213338585" type="audio/mp4"/>
+      <itunes:duration>8820</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>Med Lina Asp</title>
+      <description>P3-profiler guidar dig genom den bästa musiken.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2898975</link>
+      <guid isPermaLink="false">p3med-2898975</guid>
+      <pubDate>Thu, 24 Dec 2026 05:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261224_0603_192.m4a" length="169799388" type="audio/mp4"/>
+      <itunes:duration>7020</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
+    </item>
     <item>
       <title>Med Annie Widman</title>
       <description>P3-profiler guidar dig genom den bästa musiken.</description>
@@ -153,66 +213,6 @@
       <pubDate>Thu, 17 Dec 2026 21:30:00 +0000</pubDate>
       <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261217_2230_192.m4a" length="130615711" type="audio/mp4"/>
       <itunes:duration>5400</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 med Navid Bavey</title>
-      <description>P3-profiler guidar dig genom den bästa musiken.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2898740</link>
-      <guid isPermaLink="false">p3med-2898740</guid>
-      <pubDate>Thu, 17 Dec 2026 16:30:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261217_1730_192.m4a" length="217691751" type="audio/mp4"/>
-      <itunes:duration>9000</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/50c212e8-f887-4e59-b018-fb3c3b13d089.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 med Annie Widman</title>
-      <description>Annie tar sig ann Phoebe Bridgers demo-filer som hon delat med världen. Senare blir det en närmre titt på Årets låt-nominerade ”Storm II” av Yung Lean och GENER8ION.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2898738</link>
-      <guid isPermaLink="false">p3med-2898738</guid>
-      <pubDate>Thu, 17 Dec 2026 11:30:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261217_1230_192.m4a" length="261230025" type="audio/mp4"/>
-      <itunes:duration>10800</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/f77ef57d-4d35-4a45-ab41-eb9b353a7e47.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>Med Annie Widman</title>
-      <description>P3-profiler guidar dig genom den bästa musiken.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2898735</link>
-      <guid isPermaLink="false">p3med-2898735</guid>
-      <pubDate>Wed, 16 Dec 2026 21:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261216_2203_192.m4a" length="169799783" type="audio/mp4"/>
-      <itunes:duration>7020</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 med Navid Bavey</title>
-      <description>P3-profiler guidar dig genom den bästa musiken.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2898733</link>
-      <guid isPermaLink="false">p3med-2898733</guid>
-      <pubDate>Wed, 16 Dec 2026 16:30:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261216_1730_192.m4a" length="217691667" type="audio/mp4"/>
-      <itunes:duration>9000</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/50c212e8-f887-4e59-b018-fb3c3b13d089.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 med Juan Havana</title>
-      <description>Juan zoomar in på Årets Låt nominerade ”Lucky again” av Lykke Li. Och sen får han finbesök av Moonica Mac som visar filerna bakom låten ”Blau Hajmel”.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2898731</link>
-      <guid isPermaLink="false">p3med-2898731</guid>
-      <pubDate>Wed, 16 Dec 2026 11:30:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261216_1230_192.m4a" length="261229671" type="audio/mp4"/>
-      <itunes:duration>10800</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/0c36da39-2db3-4f34-9f68-76fa3c0ebe99.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>Med Annie Widman</title>
-      <description>P3-profiler guidar dig genom den bästa musiken.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2898728</link>
-      <guid isPermaLink="false">p3med-2898728</guid>
-      <pubDate>Tue, 15 Dec 2026 21:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261215_2203_192.m4a" length="169800175" type="audio/mp4"/>
-      <itunes:duration>7020</itunes:duration>
       <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
     </item>
   </channel>
