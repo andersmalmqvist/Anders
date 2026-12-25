@@ -14,7 +14,17 @@
     <itunes:author>Sveriges Radio</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music"/>
-    <lastBuildDate>Sat, 19 Dec 2026 21:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Elektroniskt i P2 Podd #60: Alessandro Cortini</title>
+      <description>Alessandro Cortini var tidigare medlem i Nine Inch Nails. På egen hand gör han stämningsfull ambient.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2877971</link>
+      <guid isPermaLink="false">elektroniskt-2877971</guid>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://static-cdn.sr.se/laddahem/podradio/2026/10/elektroniskt_i_p2_elektroniskt_i_p2_podd_60_al_20261009_0943195579.mp3" length="13656105" type="audio/mpeg"/>
+      <itunes:duration>853</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4432/4717dc06-6de1-42fb-954e-12e0e9c97551.jpg?preset=api-default-square"/>
+    </item>
     <item>
       <title>Introspektion</title>
       <description>Amina Hocine blickar inåt på aktuella ”X3”. Matilda Tjäders opera ”Shelf Life” visar att det finns plats för introspektion även i shoppinggallerior.</description>
@@ -154,16 +164,6 @@
       <enclosure url="https://static-cdn.sr.se/laddahem/podradio/2025/11/elektroniskt_i_p2_elektroniskt_i_p2_podd_49_ma_20251112_1000438443.mp3" length="15670830" type="audio/mpeg"/>
       <itunes:duration>979</itunes:duration>
       <itunes:image href="https://static-cdn.sr.se/images/4432/e7ce2217-41fc-43a2-8ae6-ee4899ab4e1e.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>Elektroniskt i P2 Podd #48: Dorit Chrysler</title>
-      <description>Dorit Chrysler berättar om sitt favoritinstrument: thereminen.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2651415</link>
-      <guid isPermaLink="false">elektroniskt-2651415</guid>
-      <pubDate>Fri, 03 Oct 2025 06:00:00 +0000</pubDate>
-      <enclosure url="https://static-cdn.sr.se/laddahem/podradio/2025/08/elektroniskt_i_p2_elektroniskt_i_p2_podd_48_do_20250917_1153472710.mp3" length="21077915" type="audio/mpeg"/>
-      <itunes:duration>1317</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4432/0b8e72ea-9ca9-4655-9624-2243b26ed40c.jpg?preset=api-default-square"/>
     </item>
   </channel>
 </rss>
