@@ -14,7 +14,57 @@
     <itunes:author>Sveriges Radio</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music"/>
-    <lastBuildDate>Sat, 19 Dec 2026 19:03:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:03:00 +0000</lastBuildDate>
+    <item>
+      <title>P3 Klubbmixhits 2026 med Hogland</title>
+      <description>Årets stora klubblåtar och hits från dansgolven urvalt, presenterat, mixat och mashat av en av Sveriges vassaste DJs, Hogland. Höj volymen och låt klubbmusiken ta dig in i helgstämningen!</description>
+      <link>https://www.sverigesradio.se/avsnitt/2901034</link>
+      <guid isPermaLink="false">p3mix-2901034</guid>
+      <pubDate>Fri, 25 Dec 2026 19:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_klubbmixhits/2026/12/p3_klubbmixhits_20261225_2003_192.m4a" length="82722145" type="audio/mp4"/>
+      <itunes:duration>3420</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/5047/b0f7715f-2747-427b-b470-bf3b2feaee43.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 Hitmix Jul med Ayan Jamal</title>
+      <description>Kom in i julkänslan i sällskap av Ayan Jamal och en hitmix som erbjuder både nya låtar på temat och oväntade klassiker. Musik med Olivia Rodrigo, Hurala och Dolly Parton m.fl. Repris.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2904444</link>
+      <guid isPermaLink="false">p3mix-2904444</guid>
+      <pubDate>Fri, 25 Dec 2026 18:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_hitmix/2026/12/p3_hitmix_20261225_1903_192.m4a" length="82724175" type="audio/mp4"/>
+      <itunes:duration>3420</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/5047/d4c93daa-c1d8-4fc6-bb10-46674cab0f28.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 Hitmix Jul med Tord</title>
+      <description>Välkommen till en Wonderful Christmas Special där Tord frossar i julmusik och skapar julstämning. Repris.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2901032</link>
+      <guid isPermaLink="false">p3mix-2901032</guid>
+      <pubDate>Fri, 25 Dec 2026 17:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_hitmix/2026/12/p3_hitmix_20261225_1803_192.m4a" length="82724175" type="audio/mp4"/>
+      <itunes:duration>3420</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/5047/61305e94-cdbc-4e70-a2eb-f02974c04edc.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 Loungemix: Jul med Funky Loffe</title>
+      <description>Jul-soul, jul-funk och annan svängig julmusik med Funky Loffe. Klassiker och ovanligheter med varma och svängiga toner till högtiderna. Repris</description>
+      <link>https://www.sverigesradio.se/avsnitt/2901154</link>
+      <guid isPermaLink="false">p3mix-2901154</guid>
+      <pubDate>Thu, 24 Dec 2026 20:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_loungemix/2026/12/p3_loungemix_20261224_2103_192.m4a" length="82723281" type="audio/mp4"/>
+      <itunes:duration>3420</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/5047/9d77a2a9-9345-4b76-b0c0-aa8eaa9b458e.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>Skivhyllan i P3 Julmusik med Mio Oliwa</title>
+      <description>Drömmig julmusik från indiepopen, shoegazen &amp; den alternativa folkens vintriga ljudlandskap. Musik med bl.a. Cocteau Twins, Broadcast &amp; Sufjan Stevens.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2905195</link>
+      <guid isPermaLink="false">p3mix-2905195</guid>
+      <pubDate>Thu, 24 Dec 2026 19:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/skivhyllan_i_p3/2026/12/skivhyllan_i_p3_20261224_2003_192.m4a" length="82723183" type="audio/mp4"/>
+      <itunes:duration>3420</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/5047/57967432-8e7c-42bd-beb4-48bc2249af01.jpg?preset=api-default-square"/>
+    </item>
     <item>
       <title>P3 Loungemix: Jul med Funky Loffe</title>
       <description>Jul-soul, jul-funk och annan svängig julmusik med Funky Loffe. Klassiker och ovanligheter med varma och svängiga toner till högtiderna. Repris</description>
@@ -164,56 +214,6 @@
       <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_klubbmixhits/2026/11/p3_klubbmixhits_20261128_2003_192.m4a" length="82724235" type="audio/mp4"/>
       <itunes:duration>3420</itunes:duration>
       <itunes:image href="https://static-cdn.sr.se/images/5047/ba8ef836-b6e0-4cef-91df-b324e79cc4c7.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>Skivhyllan i P3: 2026 med Petrina Hinas</title>
-      <description>Det bästa från musikåret inom elektroniskt, indie och experimentell pop. Med musik från DJ Suzy, GRANT, Fontaines D.C. och många fler. Petrina Hinas väljer ut sina personliga favoriter.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2897192</link>
-      <guid isPermaLink="false">p3mix-2897192</guid>
-      <pubDate>Sat, 28 Nov 2026 18:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/skivhyllan_i_p3/2026/11/skivhyllan_i_p3_20261128_1903_192.m4a" length="82724199" type="audio/mp4"/>
-      <itunes:duration>3420</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/5047/fad6a3c5-09df-4fc8-875a-f8e8910380ab.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 Tracksmix 90-tal med Mio Oliwa</title>
-      <description>Klassisk 90-talsindie, sockriga pophits &amp; oförglömliga eurodance mixas ihop i det här avsnittet. Musik med bl.a. Cardigans, Beastie Boys och Haddaway. Repris</description>
-      <link>https://www.sverigesradio.se/avsnitt/2894021</link>
-      <guid isPermaLink="false">p3mix-2894021</guid>
-      <pubDate>Sat, 28 Nov 2026 12:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_tracksmix/2026/11/p3_tracksmix_20261128_1303_192.m4a" length="82724187" type="audio/mp4"/>
-      <itunes:duration>3420</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/5047/2a0c0c40-03a4-4d24-b800-43804bc899e5.png?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 Klubbmix med Rebecca &amp; Fiona</title>
-      <description>Världens bästa klubbmixduo Rebecca &amp; Fiona är tillbaka med en dansmusiktimme som är fullsmockad med fet house mode, färska ids och nylagade singeln ”House Girl”! Repris.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2894019</link>
-      <guid isPermaLink="false">p3mix-2894019</guid>
-      <pubDate>Fri, 27 Nov 2026 20:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_klubbmix/2026/11/p3_klubbmix_20261127_2103_192.m4a" length="82724199" type="audio/mp4"/>
-      <itunes:duration>3420</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/5047/ed4d4754-d20c-411b-b1ce-01caf930db0a.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 Klubbmix 2026 med Albin Myers</title>
-      <description>Albin Myers bjuder på genrebändande dansmusik i sin årsbästamix, där svenska akter som Megra, Killen. och Rebecca &amp; Fiona är representerade.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2892571</link>
-      <guid isPermaLink="false">p3mix-2892571</guid>
-      <pubDate>Fri, 27 Nov 2026 19:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_klubbmix/2026/11/p3_klubbmix_20261127_2003_192.m4a" length="82724211" type="audio/mp4"/>
-      <itunes:duration>3420</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/5047/530b3014-e532-4773-afee-7eced24390e4.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 Klubbmixhits med Mayka</title>
-      <description>Disco, tech house, drum &amp; bass och en rejäl dos nostalgi! Mayka skruvar upp tempot med allt från Ladytron och Prospa till Azealia Banks, Chromeo och deadmau5. Repris.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2894003</link>
-      <guid isPermaLink="false">p3mix-2894003</guid>
-      <pubDate>Fri, 27 Nov 2026 18:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_klubbmixhits/2026/11/p3_klubbmixhits_20261127_1903_192.m4a" length="82724223" type="audio/mp4"/>
-      <itunes:duration>3420</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/5047/60b286eb-04f9-4516-bc73-975065b4d399.jpg?preset=api-default-square"/>
     </item>
   </channel>
 </rss>
