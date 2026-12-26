@@ -14,7 +14,17 @@
     <itunes:author>Sveriges Radio</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music"/>
-    <lastBuildDate>Sat, 19 Dec 2026 18:03:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:07:00 +0000</lastBuildDate>
+    <item>
+      <title>P4 Musikmix: Julspecial med Micke Cederberg</title>
+      <description>Hör 16 härliga julklassiker med tillhörande anekdoter!</description>
+      <link>https://www.sverigesradio.se/avsnitt/2899485</link>
+      <guid isPermaLink="false">p4musikmix-2899485</guid>
+      <pubDate>Wed, 23 Dec 2026 22:07:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/autorec/et2w/p4/p4_musikmix/2026/12/SRP4RIKS_2026-12-23_230700_3180_a32.m4a" length="13020034" type="audio/mp4"/>
+      <itunes:duration>3180</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/5483/af554001-6033-4ba5-adc6-694233ae097c.jpg?preset=api-default-square"/>
+    </item>
     <item>
       <title>P4 Musikmix med Cia Sivertsdotter</title>
       <description>I Kvällens musikmix bjuder Cia på två låtar med spökigt tema, på Greklands första (och hittills enda) Eurovision etta och fyra jullåtar.</description>
