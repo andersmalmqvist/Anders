@@ -14,7 +14,37 @@
     <itunes:author>Sveriges Radio</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music"/>
-    <lastBuildDate>Fri, 25 Dec 2026 19:03:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 19:03:00 +0000</lastBuildDate>
+    <item>
+      <title>P3 Klubbmix Årsbästa 2026 med Linda Nordeman &amp; Calle Dernulf (Del 2)</title>
+      <description>Stora klubblåtar och favoriter från 2026 med Linda Nordeman &amp; Calle Dernulf. Dansmusik som satt avtryck under året i varierade sound av house, UK Garage, techno och bas smatter.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2904917</link>
+      <guid isPermaLink="false">p3mix-2904917</guid>
+      <pubDate>Sat, 26 Dec 2026 19:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_klubbmix/2026/12/p3_klubbmix_20261226_2003_192.m4a" length="82724211" type="audio/mp4"/>
+      <itunes:duration>3420</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/5047/f76c4f44-4ec5-476a-b18e-bc24d84eb0b0.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 Klubbmix Årsbästa 2026 med Linda Nordeman &amp; Calle Dernulf (Del 1)</title>
+      <description>Stora klubblåtar och favoriter från 2026 med Linda Nordeman &amp; Calle Dernulf. Dansmusik som satt avtryck under året i varierade sound av house, nu-disco, breakbeat, rave, electro m.m.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2904916</link>
+      <guid isPermaLink="false">p3mix-2904916</guid>
+      <pubDate>Sat, 26 Dec 2026 18:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_klubbmix/2026/12/p3_klubbmix_20261226_1903_192.m4a" length="82723123" type="audio/mp4"/>
+      <itunes:duration>3420</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/5047/86166f04-73ae-4416-bd9a-5f157b1f4c0b.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 Tracksmix 80-tal med Mio Oliwa</title>
+      <description>Hitkalas av rang i Tracksmix där vi ska ta oss tillbaka till det goa, glada 80-talets låtskatt. Musik med bl.a. The Smiths, Pet Shop Boys och Neneh Cherry. Repris</description>
+      <link>https://www.sverigesradio.se/avsnitt/2902601</link>
+      <guid isPermaLink="false">p3mix-2902601</guid>
+      <pubDate>Sat, 26 Dec 2026 12:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_tracksmix/2026/12/p3_tracksmix_20261226_1303_192.m4a" length="82723219" type="audio/mp4"/>
+      <itunes:duration>3420</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/5047/2a0c0c40-03a4-4d24-b800-43804bc899e5.png?preset=api-default-square"/>
+    </item>
     <item>
       <title>P3 Klubbmixhits 2026 med Hogland</title>
       <description>Årets stora klubblåtar och hits från dansgolven urvalt, presenterat, mixat och mashat av en av Sveriges vassaste DJs, Hogland. Höj volymen och låt klubbmusiken ta dig in i helgstämningen!</description>
@@ -184,36 +214,6 @@
       <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_klubbmix/2026/12/p3_klubbmix_20261211_2003_192.m4a" length="82723231" type="audio/mp4"/>
       <itunes:duration>3420</itunes:duration>
       <itunes:image href="https://static-cdn.sr.se/images/5047/f76c4f44-4ec5-476a-b18e-bc24d84eb0b0.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 Klubbmix Årsbästa 2026 med Linda Nordeman &amp; Calle Dernulf (Del 1)</title>
-      <description>Stora klubblåtar och favoriter från 2026 med Linda Nordeman &amp; Calle Dernulf. Dansmusik som satt avtryck under året i varierade sound av house, nu-disco, breakbeat, rave, electro m.m</description>
-      <link>https://www.sverigesradio.se/avsnitt/2896225</link>
-      <guid isPermaLink="false">p3mix-2896225</guid>
-      <pubDate>Fri, 11 Dec 2026 18:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_klubbmix/2026/12/p3_klubbmix_20261211_1903_192.m4a" length="82724163" type="audio/mp4"/>
-      <itunes:duration>3420</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/5047/86166f04-73ae-4416-bd9a-5f157b1f4c0b.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 Hitmix 2026 med Assaad Daoudi</title>
-      <description>Assaad summerar 2026 genom låtar, artister och musikögonblick som satt störst avtryck i hans musikhjärta. Här hör du popdrottningar, nya stjärnskott och hitfenomen från året som gått!</description>
-      <link>https://www.sverigesradio.se/avsnitt/2896224</link>
-      <guid isPermaLink="false">p3mix-2896224</guid>
-      <pubDate>Fri, 11 Dec 2026 17:02:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_hitmix/2026/12/p3_hitmix_20261211_1802_192.m4a" length="84175151" type="audio/mp4"/>
-      <itunes:duration>3480</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/5047/a542cc75-1c9b-49b2-bda4-50ff088665c7.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 Klubbmixhits med Samir Yosufi: 15 anthems bortom The Bells</title>
-      <description>Det vore inte att sticka ut hakan direkt, att kalla ”The Bells” av Jeff Mills för världens mest kända technolåt. Men vilka fler finns där ute?</description>
-      <link>https://www.sverigesradio.se/avsnitt/2892582</link>
-      <guid isPermaLink="false">p3mix-2892582</guid>
-      <pubDate>Sat, 28 Nov 2026 19:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_klubbmixhits/2026/11/p3_klubbmixhits_20261128_2003_192.m4a" length="82724235" type="audio/mp4"/>
-      <itunes:duration>3420</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/5047/ba8ef836-b6e0-4cef-91df-b324e79cc4c7.jpg?preset=api-default-square"/>
     </item>
   </channel>
 </rss>
