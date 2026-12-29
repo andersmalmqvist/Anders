@@ -14,7 +14,47 @@
     <itunes:author>Sveriges Radio</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music"/>
-    <lastBuildDate>Mon, 28 Dec 2026 16:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:05:00 +0000</lastBuildDate>
+    <item>
+      <title>Med Annie Widman</title>
+      <description>P3-profiler guidar dig genom den bästa musiken.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2901896</link>
+      <guid isPermaLink="false">p3med-2901896</guid>
+      <pubDate>Tue, 29 Dec 2026 21:05:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261229_2205_192.m4a" length="166896587" type="audio/mp4"/>
+      <itunes:duration>6900</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 Musik</title>
+      <description>P3-profiler guidar dig genom den bästa musiken.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2904062</link>
+      <guid isPermaLink="false">p3med-2904062</guid>
+      <pubDate>Tue, 29 Dec 2026 16:30:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261229_1730_192.m4a" length="217691775" type="audio/mp4"/>
+      <itunes:duration>9000</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>Annie Widman</title>
+      <description>P3-profiler guidar dig genom den bästa musiken.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2901892</link>
+      <guid isPermaLink="false">p3med-2901892</guid>
+      <pubDate>Tue, 29 Dec 2026 12:02:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261229_1302_192.m4a" length="214789405" type="audio/mp4"/>
+      <itunes:duration>8880</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>Med Lina Asp</title>
+      <description>P3-profiler guidar dig genom den bästa musiken.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2901889</link>
+      <guid isPermaLink="false">p3med-2901889</guid>
+      <pubDate>Tue, 29 Dec 2026 04:59:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261229_0559_192.m4a" length="88527546" type="audio/mp4"/>
+      <itunes:duration>3660</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
+    </item>
     <item>
       <title>P3 Musik</title>
       <description>P3-profiler guidar dig genom den bästa musiken.</description>
@@ -174,46 +214,6 @@
       <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261223_2203_192.m4a" length="169799243" type="audio/mp4"/>
       <itunes:duration>7020</itunes:duration>
       <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 med Navid Bavey</title>
-      <description>P3-profiler guidar dig genom den bästa musiken.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2898773</link>
-      <guid isPermaLink="false">p3med-2898773</guid>
-      <pubDate>Wed, 23 Dec 2026 16:30:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261223_1730_192.m4a" length="217691655" type="audio/mp4"/>
-      <itunes:duration>9000</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/50c212e8-f887-4e59-b018-fb3c3b13d089.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 med Annie Widman</title>
-      <description>Annie gästas av Mio Oliwa som ger ett smakprov på den ”alternativa julmusiken” som hörs i den senaste Skivhyllan i P3! Och musikreporter Fabian Lantz hjälper reda ut den konspiratoriska masspsykosen som Frank Ocean-fans gått igenom under veckan.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2898771</link>
-      <guid isPermaLink="false">p3med-2898771</guid>
-      <pubDate>Wed, 23 Dec 2026 11:30:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261223_1230_192.m4a" length="261229727" type="audio/mp4"/>
-      <itunes:duration>10800</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/f77ef57d-4d35-4a45-ab41-eb9b353a7e47.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>Med Annie Widman</title>
-      <description>P3-profiler guidar dig genom den bästa musiken.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2898768</link>
-      <guid isPermaLink="false">p3med-2898768</guid>
-      <pubDate>Tue, 22 Dec 2026 21:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261222_2203_192.m4a" length="169800187" type="audio/mp4"/>
-      <itunes:duration>7020</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 med Navid Bavey</title>
-      <description>P3-profiler guidar dig genom den bästa musiken.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2898766</link>
-      <guid isPermaLink="false">p3med-2898766</guid>
-      <pubDate>Tue, 22 Dec 2026 16:30:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261222_1730_192.m4a" length="217691835" type="audio/mp4"/>
-      <itunes:duration>9000</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/50c212e8-f887-4e59-b018-fb3c3b13d089.jpg?preset=api-default-square"/>
     </item>
   </channel>
 </rss>
