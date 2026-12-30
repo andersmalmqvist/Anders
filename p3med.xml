@@ -14,7 +14,47 @@
     <itunes:author>Sveriges Radio</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music"/>
-    <lastBuildDate>Tue, 29 Dec 2026 21:05:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:05:00 +0000</lastBuildDate>
+    <item>
+      <title>Med Annie Widman</title>
+      <description>P3-profiler guidar dig genom den bästa musiken.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2901905</link>
+      <guid isPermaLink="false">p3med-2901905</guid>
+      <pubDate>Wed, 30 Dec 2026 21:05:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261230_2205_192.m4a" length="166896611" type="audio/mp4"/>
+      <itunes:duration>6900</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 Musik med Natasha Azarmi</title>
+      <description>P3-profiler guidar dig genom den bästa musiken.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2904063</link>
+      <guid isPermaLink="false">p3med-2904063</guid>
+      <pubDate>Wed, 30 Dec 2026 16:30:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261230_1730_192.m4a" length="217691679" type="audio/mp4"/>
+      <itunes:duration>9000</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/b14c26d0-3882-4afd-a48d-d9cb25b99a4a.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>Annie Widman</title>
+      <description>P3-profiler guidar dig genom den bästa musiken.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2901901</link>
+      <guid isPermaLink="false">p3med-2901901</guid>
+      <pubDate>Wed, 30 Dec 2026 12:02:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261230_1302_192.m4a" length="214789366" type="audio/mp4"/>
+      <itunes:duration>8880</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>Med Lina Asp</title>
+      <description>P3-profiler guidar dig genom den bästa musiken.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2901898</link>
+      <guid isPermaLink="false">p3med-2901898</guid>
+      <pubDate>Wed, 30 Dec 2026 04:59:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261230_0559_192.m4a" length="88529877" type="audio/mp4"/>
+      <itunes:duration>3660</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
+    </item>
     <item>
       <title>Med Annie Widman</title>
       <description>P3-profiler guidar dig genom den bästa musiken.</description>
@@ -174,46 +214,6 @@
       <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261224_1530_192.m4a" length="174153991" type="audio/mp4"/>
       <itunes:duration>7200</itunes:duration>
       <itunes:image href="https://static-cdn.sr.se/images/4323/f20bde60-d8bf-4b38-99a5-20729a44806a.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 Musik med Annie Widman</title>
-      <description>P3-profiler guidar dig genom den bästa musiken.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2907856</link>
-      <guid isPermaLink="false">p3med-2907856</guid>
-      <pubDate>Thu, 24 Dec 2026 12:30:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261224_1330_192.m4a" length="174154014" type="audio/mp4"/>
-      <itunes:duration>7200</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/f77ef57d-4d35-4a45-ab41-eb9b353a7e47.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>Med Emma Percival</title>
-      <description>P3-profiler guidar dig genom den bästa musiken.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2898978</link>
-      <guid isPermaLink="false">p3med-2898978</guid>
-      <pubDate>Thu, 24 Dec 2026 10:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261224_1103_192.m4a" length="213338585" type="audio/mp4"/>
-      <itunes:duration>8820</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>Med Lina Asp</title>
-      <description>P3-profiler guidar dig genom den bästa musiken.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2898975</link>
-      <guid isPermaLink="false">p3med-2898975</guid>
-      <pubDate>Thu, 24 Dec 2026 05:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261224_0603_192.m4a" length="169799388" type="audio/mp4"/>
-      <itunes:duration>7020</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>Med Annie Widman</title>
-      <description>P3-profiler guidar dig genom den bästa musiken.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2898775</link>
-      <guid isPermaLink="false">p3med-2898775</guid>
-      <pubDate>Wed, 23 Dec 2026 21:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261223_2203_192.m4a" length="169799243" type="audio/mp4"/>
-      <itunes:duration>7020</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
     </item>
   </channel>
 </rss>
