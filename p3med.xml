@@ -14,7 +14,27 @@
     <itunes:author>Sveriges Radio</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music"/>
-    <lastBuildDate>Thu, 31 Dec 2026 14:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:03:00 +0000</lastBuildDate>
+    <item>
+      <title>P3 med Juan Havana</title>
+      <description>Juan håller dig sällskap i musiken på årets första dag och hjälper dig att soundtracka dina nyårslöften. Dessutom har det blivit dags för en nyårsrensning! Vad vill vi lämna i det gamla året och vad bjuder vi med oss in i 2027?</description>
+      <link>https://www.sverigesradio.se/avsnitt/2901919</link>
+      <guid isPermaLink="false">p3med-2901919</guid>
+      <pubDate>Fri, 01 Jan 2027 10:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2027/01/p3_med_20270101_1103_192.m4a" length="387490214" type="audio/mp4"/>
+      <itunes:duration>16020</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/0c36da39-2db3-4f34-9f68-76fa3c0ebe99.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 Musik</title>
+      <description>P3-profiler guidar dig genom den bästa musiken.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2901917</link>
+      <guid isPermaLink="false">p3med-2901917</guid>
+      <pubDate>Fri, 01 Jan 2027 05:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2027/01/p3_musik_20270101_0603_192.m4a" length="169799123" type="audio/mp4"/>
+      <itunes:duration>7020</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
+    </item>
     <item>
       <title>Årskrönika 2026</title>
       <description>P3-profiler guidar dig genom den bästa musiken.</description>
@@ -193,26 +213,6 @@
       <pubDate>Fri, 25 Dec 2026 21:05:00 +0000</pubDate>
       <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261225_2205_192.m4a" length="166897813" type="audio/mp4"/>
       <itunes:duration>6900</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 med Annie Widman</title>
-      <description>Annie följer med dig under juldagen med bra musik och härligt sällskap!</description>
-      <link>https://www.sverigesradio.se/avsnitt/2899059</link>
-      <guid isPermaLink="false">p3med-2899059</guid>
-      <pubDate>Fri, 25 Dec 2026 10:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_med/2026/12/p3_med_20261225_1103_192.m4a" length="387489556" type="audio/mp4"/>
-      <itunes:duration>16020</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/4323/f77ef57d-4d35-4a45-ab41-eb9b353a7e47.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>Med Lina Asp</title>
-      <description>P3-profiler guidar dig genom den bästa musiken.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2899056</link>
-      <guid isPermaLink="false">p3med-2899056</guid>
-      <pubDate>Fri, 25 Dec 2026 05:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_musik/2026/12/p3_musik_20261225_0603_192.m4a" length="169800021" type="audio/mp4"/>
-      <itunes:duration>7020</itunes:duration>
       <itunes:image href="https://static-cdn.sr.se/images/4323/963e16bf-2480-4988-ac0b-3d053776fdfd.jpg?preset=api-default-square"/>
     </item>
   </channel>
