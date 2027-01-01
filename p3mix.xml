@@ -14,7 +14,77 @@
     <itunes:author>Sveriges Radio</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:category text="Music"/>
-    <lastBuildDate>Sat, 26 Dec 2026 19:03:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:03:00 +0000</lastBuildDate>
+    <item>
+      <title>P3 Klubbmix med Linda Nordeman &amp; gästdj Fred Falke</title>
+      <description>Fransk feelgoodhouse från en av pionjärerna inom french touch! Fred Falke levererar en gästmix med både nya och gamla favoriter, och Linda Nordeman fyller resten av timmen med nya danspärlor.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2902619</link>
+      <guid isPermaLink="false">p3mix-2902619</guid>
+      <pubDate>Fri, 01 Jan 2027 19:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_klubbmix/2027/01/p3_klubbmix_20270101_2003_192.m4a" length="82724223" type="audio/mp4"/>
+      <itunes:duration>3420</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/5047/b14b9290-3824-4d18-82f3-d6d1ca5669d9.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 Klubbmixhits 2026 med Hogland</title>
+      <description>Årets stora klubblåtar och hits från dansgolven urvalt, presenterat, mixat och mashat av en av Sveriges vassaste DJs, Hogland. Höj volymen och låt klubbmusiken ta dig in i helgstämningen!</description>
+      <link>https://www.sverigesradio.se/avsnitt/2903311</link>
+      <guid isPermaLink="false">p3mix-2903311</guid>
+      <pubDate>Fri, 01 Jan 2027 18:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_klubbmixhits/2027/01/p3_klubbmixhits_20270101_1903_192.m4a" length="82723195" type="audio/mp4"/>
+      <itunes:duration>3420</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/5047/b0f7715f-2747-427b-b470-bf3b2feaee43.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 Hitmix med Ayan Jamal - Enter The Stage</title>
+      <description>Ayan Jamal ger er hitlåtarna som ger mod och pepp, vare sig det är i vardagen eller som pristagare i strålkastarljuset på scen. Storslagen, kaxig musik som tar för sig och får dig att känna dig som en vinnare! Repris.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2901921</link>
+      <guid isPermaLink="false">p3mix-2901921</guid>
+      <pubDate>Fri, 01 Jan 2027 17:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_hitmix/2027/01/p3_hitmix_20270101_1803_192.m4a" length="82723207" type="audio/mp4"/>
+      <itunes:duration>3420</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/5047/d4c93daa-c1d8-4fc6-bb10-46674cab0f28.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 Nyårsaftonsmix med Platoon</title>
+      <description>DJ-kollektivet Platoon firar in det nya året på tolvslaget med en timme exklusivt producerade mashups. Här möts Veronica Maggio, ABBA, Europe, Swedish House Mafia och Avicii! Tord &amp; Nigel inleder timmen med att önska gott nytt år!</description>
+      <link>https://www.sverigesradio.se/avsnitt/2901916</link>
+      <guid isPermaLink="false">p3mix-2901916</guid>
+      <pubDate>Thu, 31 Dec 2026 23:00:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_nyrsaftonsmix/2027/01/p3_nyrsaftonsmix_20270101_0000_192.m4a" length="87077783" type="audio/mp4"/>
+      <itunes:duration>3600</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/5047/de586d80-d59d-45fa-a5ed-570d4c8902d2.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 Klubbmixhits nyår med Linda Nordeman &amp; gästmix Galantis</title>
+      <description>Nyårsspecial med en exklusiv gästmix från Galantis som innehåller mashups och vip-remixer och Linda mixar stora househits med spännande ny klubbmusik. Faithless, Tove Lo och Calvin Harris är några du hör i det här avsnittet.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2901914</link>
+      <guid isPermaLink="false">p3mix-2901914</guid>
+      <pubDate>Thu, 31 Dec 2026 21:05:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_klubbmixhits/2026/12/p3_klubbmixhits_20261231_2205_192.m4a" length="79820623" type="audio/mp4"/>
+      <itunes:duration>3300</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/5047/e6a5855c-af65-449b-bb72-0291101b21a2.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 Klubbmixhits Årsbästa 2026 med Valla Skivgarde</title>
+      <description>Festlig årsbästamix när Valla Skivgardes Filip Sundelius och Joel Söderhäll mixar klubbfavoriter från 2026 med mashups och partyhits!</description>
+      <link>https://www.sverigesradio.se/avsnitt/2904966</link>
+      <guid isPermaLink="false">p3mix-2904966</guid>
+      <pubDate>Thu, 31 Dec 2026 20:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_klubbmixhits/2026/12/p3_klubbmixhits_20261231_2103_192.m4a" length="82724223" type="audio/mp4"/>
+      <itunes:duration>3420</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/5047/747ebd86-caf3-4630-a56c-da23ff9e1fbd.jpg?preset=api-default-square"/>
+    </item>
+    <item>
+      <title>P3 Nyårsaftonsmix med Tord</title>
+      <description>Fira nyår i P3 med Tord, Nigel, Gloria och massa bra musik samt nyårshälsningar från flera programledare i P3.</description>
+      <link>https://www.sverigesradio.se/avsnitt/2901912</link>
+      <guid isPermaLink="false">p3mix-2901912</guid>
+      <pubDate>Thu, 31 Dec 2026 19:03:00 +0000</pubDate>
+      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_nyrsaftonsmix/2026/12/p3_nyrsaftonsmix_20261231_2003_192.m4a" length="82724235" type="audio/mp4"/>
+      <itunes:duration>3420</itunes:duration>
+      <itunes:image href="https://static-cdn.sr.se/images/5047/593ebe49-2d0c-429d-9dd3-cb510a5f11d7.jpg?preset=api-default-square"/>
+    </item>
     <item>
       <title>P3 Klubbmix Årsbästa 2026 med Linda Nordeman &amp; Calle Dernulf (Del 2)</title>
       <description>Stora klubblåtar och favoriter från 2026 med Linda Nordeman &amp; Calle Dernulf. Dansmusik som satt avtryck under året i varierade sound av house, UK Garage, techno och bas smatter.</description>
@@ -134,86 +204,6 @@
       <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_loungemix/2026/12/p3_loungemix_20261218_2103_192.m4a" length="82723675" type="audio/mp4"/>
       <itunes:duration>3420</itunes:duration>
       <itunes:image href="https://static-cdn.sr.se/images/5047/07cd758f-4212-46a1-bdbb-c9b9d19b6206.png?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 Klubbmix med Samir och Offe: Årets utvalda låtar</title>
-      <description>Varje år lyssnar Samir igenom flera tusentals danslåtar, så att du bara behöver höra de bästa. Det här är årets utvalda. Särskild gäst: Offe</description>
-      <link>https://www.sverigesradio.se/avsnitt/2898750</link>
-      <guid isPermaLink="false">p3mix-2898750</guid>
-      <pubDate>Fri, 18 Dec 2026 19:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_klubbmix/2026/12/p3_klubbmix_20261218_2003_192.m4a" length="82723147" type="audio/mp4"/>
-      <itunes:duration>3420</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/5047/1adf1333-0372-4720-b31e-db8d7a64d33d.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 Klubbmixhits Årsbästa 2026 med Valla Skivgarde</title>
-      <description>Festlig årsbästamix när Valla Skivgardes Filip Sundelius och Joel Söderhäll mixar klubbfavoriter från 2026 med mashups och partyhits!</description>
-      <link>https://www.sverigesradio.se/avsnitt/2898749</link>
-      <guid isPermaLink="false">p3mix-2898749</guid>
-      <pubDate>Fri, 18 Dec 2026 18:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_klubbmixhits/2026/12/p3_klubbmixhits_20261218_1903_192.m4a" length="82723207" type="audio/mp4"/>
-      <itunes:duration>3420</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/5047/747ebd86-caf3-4630-a56c-da23ff9e1fbd.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 Hitmix Jul med Ayan Jamal</title>
-      <description>Kom in i julkänslan i sällskap av Ayan Jamal och en hitmix som erbjuder både nya låtar på temat och oväntade klassiker. Musik med Destiny's Child, Hurula och Dolly Parton m.fl.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2898748</link>
-      <guid isPermaLink="false">p3mix-2898748</guid>
-      <pubDate>Fri, 18 Dec 2026 17:02:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_hitmix/2026/12/p3_hitmix_20261218_1802_192.m4a" length="84175211" type="audio/mp4"/>
-      <itunes:duration>3480</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/5047/d4c93daa-c1d8-4fc6-bb10-46674cab0f28.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 Klubbmixhits med Moontalk</title>
-      <description>Dansant helgvibb när duon Moontalk mixar disco, house, 80-tal, gamla klassiker, nya klubbhits och egna edits! Musik från bl.a. Chic, Eric Prydz, Josh Wink &amp; Lil' Louis och Daft Punk!</description>
-      <link>https://www.sverigesradio.se/avsnitt/2897180</link>
-      <guid isPermaLink="false">p3mix-2897180</guid>
-      <pubDate>Sat, 12 Dec 2026 19:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_klubbmixhits/2026/12/p3_klubbmixhits_20261212_2003_192.m4a" length="82723303" type="audio/mp4"/>
-      <itunes:duration>3420</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/5047/866606a0-17df-4540-89fb-62319e3b4140.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>Skivhyllan i P3 Årsbästa 2026 med Emma &amp; Morgan</title>
-      <description>Våra musikredaktörer korar 2026s bästa låtar. Från P3-favoriter med Yung Lean och Olivia Rodrigo till slackerrock, gränslös genretombola och årets mest oväntade samarbete.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2896194</link>
-      <guid isPermaLink="false">p3mix-2896194</guid>
-      <pubDate>Sat, 12 Dec 2026 18:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/skivhyllan_i_p3/2026/12/skivhyllan_i_p3_20261212_1903_192.m4a" length="82723267" type="audio/mp4"/>
-      <itunes:duration>3420</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/5047/131a9cdb-779f-4f65-932c-1851938a86ff.jpg?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 Tracksmix 00-tal med Mio Oliwa</title>
-      <description>Expressbuss tillbaka till 00-talet och musiken som soundtrackade en miljö fylld med frostade slingor, low-rise jeans &amp; den bärbara MP3-spelarens framfart. Repris</description>
-      <link>https://www.sverigesradio.se/avsnitt/2897177</link>
-      <guid isPermaLink="false">p3mix-2897177</guid>
-      <pubDate>Sat, 12 Dec 2026 12:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_tracksmix/2026/12/p3_tracksmix_20261212_1303_192.m4a" length="82724187" type="audio/mp4"/>
-      <itunes:duration>3420</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/5047/2a0c0c40-03a4-4d24-b800-43804bc899e5.png?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 Loungemix 2026 med Juan Havana</title>
-      <description>Musiken, ögonblicken och upptäckterna som färgade mina skivspelare under 2026!</description>
-      <link>https://www.sverigesradio.se/avsnitt/2896227</link>
-      <guid isPermaLink="false">p3mix-2896227</guid>
-      <pubDate>Fri, 11 Dec 2026 20:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_loungemix/2026/12/p3_loungemix_20261211_2103_192.m4a" length="82723111" type="audio/mp4"/>
-      <itunes:duration>3420</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/5047/07cd758f-4212-46a1-bdbb-c9b9d19b6206.png?preset=api-default-square"/>
-    </item>
-    <item>
-      <title>P3 Klubbmix Årsbästa 2026 med Linda Nordeman &amp; Calle Dernulf (Del 2)</title>
-      <description>Stora klubblåtar och favoriter från 2026 med Linda Nordeman &amp; Calle Dernulf. Dansmusik som satt avtryck under året i varierade sound av house, UK Garage, techno och bas smatter.</description>
-      <link>https://www.sverigesradio.se/avsnitt/2896226</link>
-      <guid isPermaLink="false">p3mix-2896226</guid>
-      <pubDate>Fri, 11 Dec 2026 19:03:00 +0000</pubDate>
-      <enclosure url="https://lyssna-cdn.sr.se/ljudit/p3/p3_klubbmix/2026/12/p3_klubbmix_20261211_2003_192.m4a" length="82723231" type="audio/mp4"/>
-      <itunes:duration>3420</itunes:duration>
-      <itunes:image href="https://static-cdn.sr.se/images/5047/f76c4f44-4ec5-476a-b18e-bc24d84eb0b0.jpg?preset=api-default-square"/>
     </item>
   </channel>
 </rss>
